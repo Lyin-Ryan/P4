@@ -1,3 +1,20 @@
+/* custom property */
+:root {
+	--accent-color: #800000;  /* could also be coded #800 */
+	--gradient-color: #f6bb73;
+	--light-color: tan;
+	--mid-color: antiquewhite;
+	--dark-color: midnightblue;
+}
+
+/* reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	background-color: 0B132B
+}
+
 .footer {
     position: fixed;
     left: 0;
