@@ -67,6 +67,67 @@
                     document.getElementsByClassName("mm")[0].appendChild(iframe);
                 });
                 </script>
+                <p>
+                    This is a little game I made in about half a semester for a game development class at NJIT. 
+                    It's a pretty weird little top-down action game about a caveman that gets thawed after 
+                    being trapped in an ice block for a thousand years. Understandably, he freaks out and starts 
+                    destroying everything in the museum he was kept in. Pickup and throw the different pieces 
+                    of artwork/artifacts to fight your way through the staff and security of the museum.
+                </p>
+            </section>
+            <section class="dd">
+                <h3>Demon Dingus</h3>
+                <button id="dd-btn">Play Game</button>
+                <script>
+                document.getElementById('dd-btn').addEventListener('click', function() {
+                    // Remove the button
+                    this.remove(); 
+                    
+                    // Create and load the game iframe only after the click
+                    const iframe = document.createElement('iframe');
+                    iframe.src = "webGames/DemonDingusItch/index.html"; 
+                    iframe.style.aspectRatio = "16/9";
+                    iframe.style.width = "100%"
+                    iframe.style.border = "none";
+                    
+                    document.getElementsByClassName("dd")[0].appendChild(iframe);
+                });
+                </script>
+                <p>
+                    This is a really small game I made for a game jam over the course of a weekend. Move around
+                    with wasd, jump with spacebar, and dash with the left shift button. Try to avoid enemies 
+                    during the day and dash through them at night to kill them. I have a few problems with this game, 
+                    most notably with how the days are paced out, but I'm still pretty happy with how it turned out 
+                    considering that it was a game jam I did by myself.
+                </p>
+            </section>
+            <section class="pb">
+                <h3>Punkie Brown</h3>
+                <button id="pb-btn">Play Game</button>
+                <script>
+                document.getElementById('pb-btn').addEventListener('click', function() {
+                    // Remove the button
+                    this.remove(); 
+                    
+                    // Create and load the game iframe only after the click
+                    const iframe = document.createElement('iframe');
+                    iframe.src = "webGames/Punkie.V006/index.html"; 
+                    iframe.style.aspectRatio = "16/9";
+                    iframe.style.width = "100%"
+                    iframe.style.border = "none";
+                    
+                    document.getElementsByClassName("pb")[0].appendChild(iframe);
+                });
+                </script>
+                <p>
+                    This is less of a demo than a full game, but I decided to include it in this site to 
+                    help fill out this page a little bit. It's a weirdo platformer where you can choose 
+                    to jump in any direction any time you hit something. Press space to jump, wasd to move 
+                    around when you're not jumping, and left ctrl to ground pound. When jumping, use wasd 
+                    to control the indicator when you're jumping and press space again to finalize your jump.
+                    If you take too long, then you'll jump in whatever direction the indicator is facing.
+                    Push left shift mid-air to double jump and hold e to grapple on floating platforms.
+                </p>
             </section>
 </div>
         </div>
