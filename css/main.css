@@ -12,7 +12,130 @@
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
-	background-color: 0B132B
+}
+
+body {
+    background-color: #0B132B;
+    color: #5BC0BE;
+}
+
+.navbar {
+    background-color: #3A506B;
+}
+
+.models img {
+    display: block;
+    margin: auto;
+    max-width: 500px;
+    max-height: 500px;
+}
+
+.models p {
+    max-width: 500px;
+    max-height: 500px;
+    margin: auto;
+    margin-top: 1em;
+    margin-bottom: 5em;
+    text-align: center;
+}
+
+.models h2 {
+    text-align: center;
+}
+
+.enemy1{
+    display: flex;
+    margin-bottom: 5em;
+    img{
+        max-height: 300px;
+    }
+    p{
+        margin: auto;
+        text-align: left;
+    }
+}
+.enemy2{
+    display:flex;
+    margin-bottom: 2em;
+    img{
+        max-height: 300px;
+    }
+    p{
+        margin: auto;
+        text-align: left;
+    }
+}
+
+.animations {
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.gifs {
+    .gif-row{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1.5em;
+        margin-bottom: 1.5em;
+    }
+    p{
+        margin: auto;
+        text-align: center;
+        max-width: 500px;
+        margin-bottom: 4em;
+    }
+}
+
+.gifs h2 {
+    text-align: center;
+}
+
+.mm{
+    text-align: center;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+    #mm-btn{
+        margin-top: 1.5em;
+        margin-bottom: 2em;
+    }
+    h3{
+        font-family: Garamond;
+        font-size: 2.5em;
+        
+    }
+}
+
+.dd{
+    text-align: center;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+    #dd-btn{
+        margin-top: 1.5em;
+        margin-bottom: 2em;
+    }
+    h3{
+        font-family: Brush Script MT;
+        font-size: 3em;
+    }
+}
+
+.pb{
+    text-align: center;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+    #pb-btn{
+        margin-top: 1.5em;
+        margin-bottom: 2em;
+    }
+    h3{
+        font-family: Georgia;
+        font-size: 2em;
+    }
+    p{
+        margin-bottom: 2em;
+    }
 }
 
 .footer {
