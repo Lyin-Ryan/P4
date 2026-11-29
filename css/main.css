@@ -1,3 +1,5 @@
+/*DEVELOPER: Ryan Dempsey, IS117-003, Fall 2026 */
+
 /* custom property */
 :root {
 	--accent-color: #800000;  /* could also be coded #800 */
@@ -21,6 +23,7 @@ body {
 
 .navbar {
     background-color: #3A506B;
+    border-bottom: 2px solid #5BC0BE;
 }
 
 .models img {
@@ -103,7 +106,6 @@ body {
     h3{
         font-family: Garamond;
         font-size: 2.5em;
-        
     }
 }
 
@@ -143,7 +145,7 @@ body {
     left: 0;
     bottom: 0;
     width: 100%;
-    background-color: aliceblue;
+    background-color: #3A506B;
     color: white;
     text-align: center;
     padding: 10px;

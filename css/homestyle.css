@@ -1,0 +1,74 @@
+/*DEVELOPER: Ryan Dempsey, IS117-003, Fall 2026 */
+
+/* custom property */
+:root {
+	--accent-color: #800000;  /* could also be coded #800 */
+	--gradient-color: #f6bb73;
+	--light-color: tan;
+	--mid-color: antiquewhite;
+	--dark-color: midnightblue;
+}
+
+/* reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+    background-color: #0B132B;
+    color: #5BC0BE;
+}
+
+.navbar {
+    background-color: #3A506B;
+    border-bottom: 2px solid #5BC0BE;
+}
+
+.opening{
+    margin-top: 1em;
+}
+
+.request{
+    border-bottom: 2px solid #5BC0BE;
+}
+
+.about_me{
+    margin-top: 1em;
+    border-bottom: 2px solid #5BC0BE;
+}
+
+.cards{
+    margin-top: 1em;
+    margin-bottom: 5em;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 #5BC0BE;
+  transition: 0.3s;
+  max-width: 300px;
+  text-align: center;
+  margin: auto;
+  font-family: papyrus;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 #5BC0BE;
+}
+
+.container {
+  padding: 2px 16px;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #3A506B;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.5rem;
+}
